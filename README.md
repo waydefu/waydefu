@@ -37,8 +37,8 @@
 ### [替身 StuntLoc](https://github.com/waydefu/stuntloc)：Android 模擬定位測試工具
 - **問題**：開發定位功能時，需要重現固定地點、移動路線與地理圍欄邊界。
 - **做法**：使用 Android 正規測試介面，支援地圖選點、GPX 路線播放與圍欄情境，不需 Root。
-- **證據**：單元測試、CI 與 CodeQL 安全掃描。
-- **限制**：刻意保留系統的模擬標記，不提供反偵測；目前需自行建置。
+- **證據**：[可下載的 APK](https://github.com/waydefu/stuntloc/releases)、單元測試、CI 與 CodeQL 安全掃描。
+- **限制**：目前是 v0.1.0 預先發行版；刻意保留系統的模擬標記，不提供反偵測。
 
 ### [Appointment Platform](https://github.com/waydefu/appointment-platform-public)：預約交易核心
 - **問題**：預約不能因為重送請求而重複成立。
